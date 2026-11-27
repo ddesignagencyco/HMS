@@ -1,7 +1,7 @@
 import type { Locale } from '@/lib/utils';
 
 const en = {
-  brand: { name: 'Smart Home Maintenance', tagline: 'Home Maintenance' },
+  brand: { name: 'KamAsaan', tagline: 'Har Kaam Asaan, Har Ghar Mutmain.' },
   nav: {
     services: 'Services',
     professionals: 'Professionals',
@@ -36,7 +36,7 @@ const en = {
     /* The brand wordmark lives in the logo tile, not beside it. Kept as a
        dictionary key because the mark is decorative and the header still needs a
        real accessible name and a `title` for it. */
-    brandLabel: 'Smart Home Maintenance',
+    brandLabel: 'KamAsaan',
     /* The utility strip above the main bar: the number a customer can ring, and
        a named route to help. Both are real destinations, not decoration. */
     support: 'Support',
@@ -686,7 +686,7 @@ const en = {
     allAreas: 'All areas',
     results: '{count} professionals',
     noResults: 'No professionals match those filters.',
-    verified: 'Smart Home verified',
+    verified: 'KamAsaan verified',
     jobs: '{count} verified jobs',
     experience: '{years} years’ experience',
     about: 'About',
@@ -1019,7 +1019,7 @@ const en = {
     signInText: 'Sign in to your account to manage your bookings, view service history and more.',
     registerTitle: 'Create your account',
     registerAccent: '',
-    registerText: 'Join Smart Home Maintenance and get started today.',
+    registerText: 'Join KamAsaan and get started today.',
     forgotTitle: 'Reset your password',
     forgotAccent: 'We will send you a code.',
     forgotText: 'Enter the mobile number on your account and we will send a code to set a new password.',
@@ -1098,7 +1098,7 @@ const en = {
     socialDivider: 'or continue with',
     socialComingSoon: 'Google and Facebook sign-in is coming soon.',
     /* ---- navigation copy ---- */
-    noAccount: 'New to Smart Home?',
+    noAccount: 'New to KamAsaan?',
     haveAccount: 'Already have an account?',
     needAccount: 'Need an account?',
     haveAccountShort: 'Already registered?',
@@ -1173,7 +1173,7 @@ const en = {
     securityTwoFactorTitle: 'Two-factor authentication (2FA)',
     securityTwoFactorText: 'Add an extra layer of security to protect your account from unauthorised access.',
     /* ---- the brand panel ---- */
-    panelEyebrow: 'Smart home maintenance',
+    panelEyebrow: 'Verified Professionals. Reliable Services.',
     panelTitle: 'One account for the whole house',
     panelBody: 'Book a verified professional, follow the visit while it happens, and keep every invoice and warranty in one place.',
     panelPointOne: 'Professionals are checked before they can be booked.',
@@ -3125,7 +3125,7 @@ const en = {
 };
 
 const ur: typeof en = {
-  brand: { name: 'سمارٹ ہوم مینٹیننس', tagline: 'لاہور میں تصدیق شدہ گھریلو خدمات' },
+  brand: { name: 'کام آسان', tagline: 'ہر کام آسان، ہر گھر مطمئن۔' },
   nav: {
     services: 'خدمات',
     professionals: 'پیشہ کار',
@@ -3149,7 +3149,7 @@ const ur: typeof en = {
     /* needs review */
     verificationShort: 'تصدیق',
     trackShort: 'ٹریک',
-    brandLabel: 'سمارٹ ہوم مینٹیننس',
+    brandLabel: 'کام آسان',
     support: 'مدد',
     phoneLabel: 'کال کریں',
     accountMenu: 'اکاؤنٹ مینو',
@@ -3361,7 +3361,7 @@ const ur: typeof en = {
     allAreas: 'تمام علاقے',
     results: '{count} پیشہ کار',
     noResults: 'ان فلٹرز سے کوئی پیشہ کار نہیں ملتا۔',
-    verified: 'سمارٹ ہوم تصدیق شدہ',
+    verified: 'کام آسان تصدیق شدہ',
     jobs: '{count} تصدیق شدہ کام',
     experience: '{years} سال کا تجربہ',
     about: 'تعارف',
@@ -4070,7 +4070,7 @@ const ur: typeof en = {
     signInText: 'اپنی بکنگز اور سروس ہسٹری دیکھنے کے لیے سائن ان کریں۔',
     registerTitle: 'اپنا اکاؤنٹ بنائیں',
     registerAccent: '',
-    registerText: 'اسمارٹ ہوم مینٹیننس کا حصہ بنیں اور آج ہی شروعات کریں۔',
+    registerText: 'کام آسان کا حصہ بنیں اور آج ہی شروعات کریں۔',
     forgotTitle: 'پاس ورڈ ری سیٹ کریں',
     forgotAccent: 'ہم آپ کو ایک کوڈ بھیجیں گے۔',
     forgotText: 'اکاؤنٹ کا موبائل نمبر درج کریں، ہم نیا پاس ورڈ مقرر کرنے کے لیے کوڈ بھیجیں گے۔',
@@ -4148,7 +4148,7 @@ const ur: typeof en = {
     socialDivider: 'یا جاری رکھیں',
     socialComingSoon: 'گوگل اور فیس بک سائن اِن جلد آ رہا ہے۔',
     /* ---- navigation copy ---- */
-    noAccount: 'سمارٹ ہوم پر نئے ہیں؟',
+    noAccount: 'کام آسان پر نئے ہیں؟',
     haveAccount: 'پہلے سے اکاؤنٹ ہے؟',
     needAccount: 'اکاؤنٹ بنانا ہے؟',
     haveAccountShort: 'پہلے سے رجسٹرڈ ہیں؟',

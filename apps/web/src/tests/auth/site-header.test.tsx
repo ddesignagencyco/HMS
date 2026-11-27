@@ -114,8 +114,8 @@ describe("SiteHeader", () => {
     renderTree();
     const header = screen.getByRole("banner");
     /* The mark carries an accessible name; the name must not also be visible. */
-    expect(within(header).queryAllByText("Smart Home Maintenance")).toHaveLength(0);
-    expect(within(header).getByLabelText("Smart Home Maintenance")).not.toBeNull();
+    expect(within(header).queryAllByText("KamAsaan")).toHaveLength(0);
+    expect(within(header).getByLabelText("KamAsaan")).not.toBeNull();
   });
 
   /* Everything on the utility strip is a destination a person can actually take. */
@@ -253,7 +253,7 @@ describe("SiteHeader navigation", () => {
 
     /* The mark is the brand. The brand name belongs to the logo's accessible
        name, not to a line of text beside it. */
-    expect(document.body.textContent).not.toContain("Smart Home Maintenance");
+    expect(document.body.textContent).not.toContain("KamAsaan");
   });
 
   it("labels every navigation item with a single word", async () => {

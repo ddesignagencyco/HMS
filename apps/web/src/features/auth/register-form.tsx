@@ -106,8 +106,8 @@ export function RegisterForm({ locale, dict }: { locale: Locale; dict: Dictionar
       title={locale === "ur" ? "نیا اکاؤنٹ بنائیں" : "Create your account"}
       description={
         locale === "ur"
-          ? "اسمارٹ ہوم مینٹیننس کا حصہ بنیں اور آج ہی شروعات کریں۔"
-          : "Join Smart Home Maintenance and get started today."
+          ? "کام آسان کا حصہ بنیں اور آج ہی شروعات کریں۔"
+          : "Join KamAsaan and get started today."
       }
       imageSrc={AUTH_SECONDARY_IMAGE}
       imagePlacement="right"
@@ -266,7 +266,7 @@ export function RegisterForm({ locale, dict }: { locale: Locale; dict: Dictionar
               onChange={(event) => form.setValue("acceptTerms", event.target.checked, { shouldValidate: true })}
               aria-invalid={form.formState.errors.acceptTerms ? true : undefined}
               aria-describedby={form.formState.errors.acceptTerms ? "acceptTerms-error" : undefined}
-              className="mt-0.5 size-3.5 rounded accent-[#2563eb] outline-none"
+              className="mt-0.5 size-3.5 rounded accent-[#16795a] outline-none"
             />
             <span>
               {dict.auth.termsAgree}{" "}

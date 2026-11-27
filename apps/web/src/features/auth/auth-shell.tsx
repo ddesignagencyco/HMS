@@ -39,17 +39,20 @@ let authSplitSeen = false;
 export function SmartHomeLogo({ className }: { className?: string }) {
   return (
     <div className={cn("flex items-center gap-2.5", className)}>
-      <div className="grid size-9 shrink-0 place-items-center rounded-lg bg-blue-600 text-white shadow-xs">
-        <svg viewBox="0 0 24 24" className="size-5" fill="currentColor">
-          <path d="M12 3L2 12h3v8h6v-6h2v6h6v-8h3L12 3z" />
+      <div className="grid size-9 shrink-0 place-items-center rounded-lg bg-[#eef7f3] text-[#16795A] ring-1 ring-[#16795A]/20 shadow-xs">
+        <svg viewBox="0 0 32 32" className="size-6" fill="none" stroke="currentColor" strokeWidth="2.1" strokeLinecap="round" strokeLinejoin="round">
+          <path d="M5.5 13.5 16 5.2l10.5 8.3v10.2a2.3 2.3 0 0 1-2.3 2.3H16v-4.2" />
+          <path d="M5.5 13.5v10.2A2.3 2.3 0 0 0 7.8 26H12" />
+          <path d="M12.2 17.2h7.6v1.6a3.8 3.8 0 0 1-7.6 0v-1.6z" />
+          <path d="M14.2 13.8v3.4M17.8 13.8v3.4" />
         </svg>
       </div>
       <div>
-        <span className="block text-[15px] font-extrabold leading-tight tracking-tight text-slate-900">
-          Smart Home Maintenance
+        <span className="block text-[16px] font-extrabold leading-tight tracking-tight text-slate-900">
+          Kam<span className="text-[#16795A]">Asaan</span>
         </span>
-        <span className="block text-[8.5px] font-bold uppercase tracking-widest text-slate-400">
-          Cleaner homes. Happier lives.
+        <span className="block text-[9.5px] font-semibold tracking-wide text-slate-500">
+          Har Kaam Asaan, Har Ghar Mutmain.
         </span>
       </div>
     </div>
@@ -278,13 +281,13 @@ function VisualContent({ visualVariant, locale }: { visualVariant: "signin" | "s
       >
         <defs>
           <linearGradient id="auth-compact-wave" x1="0" y1="0" x2="0.6" y2="1">
-            <stop offset="0%" stopColor="#1e3a8a" stopOpacity="0.96" />
-            <stop offset="50%" stopColor="#1d4ed8" stopOpacity="0.94" />
-            <stop offset="100%" stopColor="#1e40af" stopOpacity="0.98" />
+            <stop offset="0%" stopColor="#0c2920" stopOpacity="0.96" />
+            <stop offset="50%" stopColor="#16795a" stopOpacity="0.94" />
+            <stop offset="100%" stopColor="#116148" stopOpacity="0.98" />
           </linearGradient>
           <linearGradient id="auth-compact-arc" x1="0" y1="0" x2="1" y2="0.5">
-            <stop offset="0%" stopColor="#3b82f6" stopOpacity="0.45" />
-            <stop offset="100%" stopColor="#1d4ed8" stopOpacity="0.08" />
+            <stop offset="0%" stopColor="#10b981" stopOpacity="0.45" />
+            <stop offset="100%" stopColor="#16795a" stopOpacity="0.08" />
           </linearGradient>
         </defs>
         {/* Subtle accent arc */}

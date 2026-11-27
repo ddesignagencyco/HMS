@@ -150,19 +150,19 @@ export function BookingInvoiceCard({
   return (
     <Card className={cn("overflow-hidden border border-slate-200/80 shadow-md bg-white", className)}>
       {/* Wave / Gradient Header matching reference design */}
-      <div className="relative bg-gradient-to-r from-blue-950 via-blue-900 to-blue-700 p-6 text-white overflow-hidden">
-        <div className="absolute -right-12 -bottom-12 w-48 h-48 rounded-full bg-blue-500/20 blur-2xl pointer-events-none" />
+      <div className="relative bg-gradient-to-r from-[#071d16] via-[#0c2920] to-[#16795a] p-6 text-white overflow-hidden">
+        <div className="absolute -right-12 -bottom-12 w-48 h-48 rounded-full bg-emerald-400/20 blur-2xl pointer-events-none" />
         <div className="relative z-10 flex flex-wrap items-start justify-between gap-4">
           <div>
-            <span className="text-[10px] font-bold uppercase tracking-widest text-blue-300">Official Tax Receipt</span>
+            <span className="text-[10px] font-bold uppercase tracking-widest text-emerald-300">Official Tax Receipt</span>
             <h2 className="text-2xl font-black tracking-wider text-white">INVOICE</h2>
-            <p className="mt-1 text-xs text-blue-200">Smart Home Maintenance Services</p>
+            <p className="mt-1 text-xs text-emerald-200">KamAsaan — Verified Professionals. Reliable Services.</p>
           </div>
           <div className="text-end">
             <span className="inline-block rounded-full bg-white/10 px-3 py-1 text-xs font-mono font-semibold tracking-wider text-white border border-white/20">
               NO: INV-{booking.code || booking.id.slice(0, 8).toUpperCase()}
             </span>
-            <p className="mt-1.5 text-[11px] text-blue-200">
+            <p className="mt-1.5 text-[11px] text-emerald-200">
               {booking.completedAt ? formatDate(booking.completedAt, locale) : formatDate(booking.createdAt, locale)}
             </p>
           </div>

@@ -25,7 +25,7 @@ const arrowClass = iconTone('link-arrow arrow-slide rtl:rotate-180');
 /* Neighbouring surface colours, matched exactly so a wave never shows
    an outline, a shadow or a seam. */
 const WHITE = '#ffffff';
-const SURFACE = '#f8fafc';
+const SURFACE = '#f9fbfa';
 
 /* ================================================================== *
  * LEVEL 1 — HERO
@@ -69,7 +69,7 @@ export function HomeHero({ locale, dict, search }: { locale: Locale; dict: Dicti
             <figure className="relative m-0 overflow-hidden rounded-[16px] bg-navy-900 shadow-lifted ring-1 ring-white/10">
               <div className="relative aspect-[16/11] w-full">
                 <Image src={heroImage.url} alt={getText(heroImage.alt, locale)} fill preload sizes="(max-width: 1023px) 100vw, 50vw" className="object-cover object-[50%_30%]" />
-                <div className="pointer-events-none absolute inset-0 bg-[linear-gradient(to_right,rgba(7,21,47,0.34),transparent_46%)]" />
+                <div className="pointer-events-none absolute inset-0 bg-[linear-gradient(to_right,rgba(7,29,22,0.36),transparent_46%)]" />
                 <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-navy-950/55 via-transparent to-transparent" />
                 <span className="absolute end-4 top-4 inline-flex items-center gap-1.5 rounded-full bg-navy-950/90 px-3 py-1.5 text-xs font-semibold text-white ring-1 ring-white/15 backdrop-blur">
                   <BadgeCheck className={iconTone('text-yellow-500')} aria-hidden="true" />
@@ -307,7 +307,7 @@ export function ClosingCtaSection({ locale, dict }: { locale: Locale; dict: Dict
         <Reveal variant="section">
           <div className="relative isolate overflow-hidden rounded-[20px] bg-navy-950 px-6 py-14 text-center text-white sm:px-12 sm:py-16 lg:px-16 lg:py-20">
             {/* one soft field for depth, and nothing else */}
-            <div className="pointer-events-none absolute inset-0 -z-10 bg-[radial-gradient(58%_78%_at_50%_0%,rgba(37,99,235,0.32),transparent_68%)]" />
+            <div className="pointer-events-none absolute inset-0 -z-10 bg-[radial-gradient(58%_78%_at_50%_0%,rgba(22,121,90,0.34),transparent_68%)]" />
 
             <div className="relative mx-auto flex max-w-3xl flex-col items-center">
               <p className="eyebrow eyebrow-dark justify-center">{dict.home.ctaEyebrow}</p>

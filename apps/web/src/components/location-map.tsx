@@ -100,12 +100,12 @@ export function LocationMap({
           className: "custom-user-marker",
           html: `
             <div style="display:flex;flex-direction:column;align-items:center;transform:translate(-50%,-100%);cursor:${!readOnly && draggable ? "grab" : "default"};">
-              <div style="width:34px;height:34px;border-radius:9999px;background:#2563eb;border:2.5px solid white;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 25px -5px rgba(37,99,235,0.5);color:white;">
+              <div style="width:34px;height:34px;border-radius:9999px;background:#16795a;border:2.5px solid white;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 25px -5px rgba(22,121,90,0.5);color:white;">
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
                   <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
                 </svg>
               </div>
-              <div style="width:8px;height:8px;border-radius:9999px;background:#1d4ed8;margin-top:-2px;box-shadow:0 2px 4px rgba(0,0,0,0.3);"></div>
+              <div style="width:8px;height:8px;border-radius:9999px;background:#116148;margin-top:-2px;box-shadow:0 2px 4px rgba(0,0,0,0.3);"></div>
             </div>
           `,
           iconSize: [34, 40],
@@ -161,7 +161,7 @@ export function LocationMap({
           className: "custom-provider-marker",
           html: `
             <div style="display:flex;flex-direction:column;align-items:center;transform:translate(-50%,-100%);cursor:pointer;">
-              <div style="padding:4px 8px;border-radius:9999px;background:#0b1b3f;border:2px solid white;color:white;font-size:11px;font-weight:600;display:flex;align-items:center;gap:4px;box-shadow:0 4px 12px rgba(11,27,63,0.35);white-space:nowrap;">
+              <div style="padding:4px 8px;border-radius:9999px;background:#0c2920;border:2px solid white;color:white;font-size:11px;font-weight:600;display:flex;align-items:center;gap:4px;box-shadow:0 4px 12px rgba(12,41,32,0.35);white-space:nowrap;">
                 <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="7" r="4"/><path d="M5.5 21a8.5 8.5 0 0 1 13 0"/></svg>
                 ${badge ? `<span>★</span>` : ""}
               </div>
@@ -179,7 +179,7 @@ export function LocationMap({
         if (m.title || m.subtitle) {
           marker.bindPopup(`
             <div style="font-family:sans-serif;padding:2px 0;">
-              <strong style="color:#0b1b3f;font-size:13px;display:block;">${m.title ?? "Professional"}</strong>
+              <strong style="color:#0c2920;font-size:13px;display:block;">${m.title ?? "Professional"}</strong>
               ${m.subtitle ? `<span style="color:#64748b;font-size:11px;display:block;margin-top:2px;">${m.subtitle}</span>` : ""}
             </div>
           `);
@@ -217,12 +217,12 @@ export function LocationMap({
               className: "custom-user-marker",
               html: `
                 <div style="display:flex;flex-direction:column;align-items:center;transform:translate(-50%,-100%);cursor:${!readOnly && draggable ? "grab" : "default"};">
-                  <div style="width:34px;height:34px;border-radius:9999px;background:#2563eb;border:2.5px solid white;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 25px -5px rgba(37,99,235,0.5);color:white;">
+                  <div style="width:34px;height:34px;border-radius:9999px;background:#16795a;border:2.5px solid white;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 25px -5px rgba(22,121,90,0.5);color:white;">
                     <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
                       <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
                     </svg>
                   </div>
-                  <div style="width:8px;height:8px;border-radius:9999px;background:#1d4ed8;margin-top:-2px;"></div>
+                  <div style="width:8px;height:8px;border-radius:9999px;background:#116148;margin-top:-2px;"></div>
                 </div>
               `,
               iconSize: [34, 40],

@@ -1,22 +1,22 @@
 @import "tailwindcss";
 
 @theme inline {
-  --color-navy: #0b1b3f;
-  --color-navy-950: #07152f;
-  --color-navy-900: #0b1b3f;
-  --color-navy-800: #102a56;
-  --color-ink: #0f172a;
+  --color-navy: #0c2920;
+  --color-navy-950: #071d16;
+  --color-navy-900: #0c2920;
+  --color-navy-800: #133c2f;
+  --color-ink: #0f1c18;
   --color-secondary: #475569;
   --color-muted: #64748b;
-  --color-line: #e2e8f0;
-  --color-page: #f8fafc;
-  --color-surface: #f8fafc;
-  --color-surface-2: #f1f5f9;
-  --color-primary: #2563eb;
-  --color-primary-strong: #1d4ed8;
+  --color-line: #dce7e2;
+  --color-page: #f9fbfa;
+  --color-surface: #f9fbfa;
+  --color-surface-2: #f0f5f2;
+  --color-primary: #16795a;
+  --color-primary-strong: #116148;
   --color-primary-foreground: #ffffff;
-  --color-blue-500: #3b82f6;
-  --color-blue-50: #eff6ff;
+  --color-blue-500: #10b981;
+  --color-blue-50: #eef7f3;
   --color-yellow-500: #facc15;
   --color-yellow-400: #fde047;
   --color-yellow-50: #fefce8;
@@ -52,12 +52,12 @@ body {
 }
 
 ::selection {
-  background: #dbeafe;
+  background: #d1fae5;
   color: var(--color-navy);
 }
 
 :focus-visible {
-  outline: 2px solid rgba(37, 99, 235, 0.25);
+  outline: 2px solid rgba(22, 121, 90, 0.3);
   outline-offset: 2px;
 }
 
@@ -73,7 +73,7 @@ textarea:focus,
 input:focus-visible,
 select:focus-visible,
 textarea:focus-visible {
-  outline: 2px solid #2563eb;
+  outline: 2px solid #16795a;
   outline-offset: 1px;
 }
 
@@ -800,8 +800,8 @@ tbody tr:hover {
 }
 
 .hms-phone-input.react-tel-input .form-control:focus {
-  border-color: #2563eb !important;
-  box-shadow: 0 0 0 1px #2563eb !important;
+  border-color: #16795a !important;
+  box-shadow: 0 0 0 1px #16795a !important;
 }
 
 .hms-phone-input.react-tel-input.has-error .form-control {
@@ -827,7 +827,7 @@ tbody tr:hover {
 
 .hms-phone-input.react-tel-input .flag-dropdown.open {
   border-radius: 8px 0 0 0 !important;
-  border-color: #2563eb !important;
+  border-color: #16795a !important;
   background-color: #ffffff !important;
 }
 
@@ -854,7 +854,7 @@ tbody tr:hover {
 
 .hms-phone-input.react-tel-input .country-list .country:hover,
 .hms-phone-input.react-tel-input .country-list .country.highlight {
-  background-color: #eff6ff !important;
+  background-color: #eef7f3 !important;
 }
 
 .hms-phone-input.react-tel-input .country-list .search {

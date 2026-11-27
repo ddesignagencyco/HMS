@@ -38,7 +38,7 @@ export function SiteFooter({ locale, dict }: { locale: Locale; dict: Dictionary 
       <div aria-hidden="true" className="pointer-events-none absolute inset-0">
         <div
           className="absolute inset-0"
-          style={{ background: "radial-gradient(52% 60% at 78% 8%, rgba(37,99,235,0.16), transparent 64%)" }}
+          style={{ background: "radial-gradient(52% 60% at 78% 8%, rgba(22,121,90,0.22), transparent 64%)" }}
         />
       </div>
 
@@ -46,7 +46,13 @@ export function SiteFooter({ locale, dict }: { locale: Locale; dict: Dictionary 
         <div>
           <Link href={localizedPath(locale)} className="inline-flex items-center gap-2.5">
             <BrandMark tone="light" />
-            <span className="text-[15px] font-bold tracking-[-0.03em] text-white">{dict.brand.name}</span>
+            {locale === "en" ? (
+              <span className="text-[16px] font-bold tracking-[-0.03em] text-white">
+                Kam<span className="text-emerald-400">Asaan</span>
+              </span>
+            ) : (
+              <span className="text-[15px] font-bold tracking-[-0.03em] text-white">{dict.brand.name}</span>
+            )}
           </Link>
           <p className="mt-5 max-w-sm text-sm leading-6 text-slate-300">{dict.footer.about}</p>
           <div className="mt-6 flex flex-wrap items-center gap-x-5 gap-y-3 text-sm">

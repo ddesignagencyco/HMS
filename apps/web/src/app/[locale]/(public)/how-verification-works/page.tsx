@@ -95,7 +95,7 @@ export default async function HowVerificationWorksPage({ params }: { params: Pro
       <Section tone="light" size="default">
         <Container>
           <div className="relative isolate overflow-hidden rounded-[20px] bg-navy-950 px-6 py-12 text-center text-white sm:px-12 sm:py-14">
-            <div className="pointer-events-none absolute inset-0 -z-10 bg-[radial-gradient(58%_78%_at_50%_0%,rgba(37,99,235,0.32),transparent_68%)]" />
+            <div className="pointer-events-none absolute inset-0 -z-10 bg-[radial-gradient(58%_78%_at_50%_0%,rgba(22,121,90,0.34),transparent_68%)]" />
             <div className="relative mx-auto flex max-w-2xl flex-col items-center">
               <h2 className="title-lead text-white">
                 {(() => {
